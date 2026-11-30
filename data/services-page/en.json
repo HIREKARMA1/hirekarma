@@ -150,7 +150,7 @@
         "name": "Dr. Suvendra Kumar Jayasingh",
         "role": "Associate Professor (Computer Science)",
         "org": "Institute of Management and Information Technology, Cuttack",
-        "image": "https://hirekarma.s3.us-east-1.amazonaws.com/testimonials/images/suvendu-jayasingh.jpg"
+        "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/testimonials/images/suvendu-jayasingh.jpg"
       },
       "cta": {
         "heading": "Bring DISHA + SOLVIQ to your campus",
@@ -358,55 +358,55 @@
           {
             "name": "Ama Gopalpur",
             "description": "Digital governance and citizen services platform for the Gopalpur region.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/ama-gopalpur.png",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/ama-gopalpur.png",
             "href": "https://amagopalpur.org/",
             "live": true
           },
           {
             "name": "Jana Samadhan",
             "description": "Grievance redressal and citizen feedback system for local administration.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/jana-samadhan.png",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/jana-samadhan.png",
             "href": "https://eabhijog.amagopalpur.org/",
             "live": true
           },
           {
             "name": "GDMSPL",
             "description": "Corporate web platform for Geometric Design Management Services.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/GDMSPL.png",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/GDMSPL.png",
             "href": "https://gdmspl.vercel.app/",
             "live": true
           },
           {
             "name": "Atal Yuva Vikas 2026",
             "description": "Youth development and engagement platform for the 2026 programme.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/atal-yuva-vikas.png",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/atal-yuva-vikas.png",
             "href": "https://atalyuvavikas.amagopalpur.org/",
             "live": true
           },
           {
             "name": "Maa Tara Tarini",
             "description": "Digital experience platform built for the Maa Tara Tarini initiative.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/maa-tara-tarini.png",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/maa-tara-tarini.png",
             "href": "https://maataratarini.hirekarma.in/",
             "live": true
           },
           {
             "name": "AARIAH",
             "description": "Product platform delivered end to end by our engineering team.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/aariah.png",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/aariah.png",
             "href": "https://aariah.vercel.app/",
             "live": true
           },
           {
             "name": "BPUT'O'JOB",
             "description": "Placement and job discovery platform for BPUT students.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/bput-o-job.avif",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/bput-o-job.avif",
             "live": false
           },
           {
             "name": "MLA Gopalpur",
             "description": "Constituency engagement and information portal for MLA Gopalpur.",
-            "image": "https://hirekarma.s3.us-east-1.amazonaws.com/it-consulting/mlagopalpur.webp",
+            "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/it-consulting/mlagopalpur.webp",
             "live": false
           }
         ]

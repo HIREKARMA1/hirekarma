@@ -64,7 +64,7 @@ const ChallengeSection: React.FC = () => {
         <div className="relative order-2 lg:order-2 flex justify-center lg:justify-end mt-6 lg:mt-0">
           <div className="relative w-full sm:w-[90%] md:w-[80%] lg:w-[100%] xl:w-[100%] h-[250px] sm:h-[200px] md:h-[300px] lg:h-[400px] xl:h-[500px] overflow-hidden rounded-2xl">
             <Image
-              src="https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/about-us/challenges_we_saw.gif"
+              src="https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/about-us/challenges_we_saw.gif"
               alt={challenge.imageAlt}
               fill
               priority

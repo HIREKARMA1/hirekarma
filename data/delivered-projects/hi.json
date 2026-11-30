@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "project-1",
-      "image": "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/delivered-projects/AmaGopalpur.png",
+      "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/delivered-projects/AmaGopalpur.png",
       "title": "अमा गोपालपुर निर्वाचन क्षेत्र डैशबोर्ड",
       "clientType": "सरकारी",
       "subtitle": "सार्वजनिक शासन डैशबोर्ड",
@@ -16,7 +16,7 @@
     },
     {
       "id": "project-2",
-      "image": "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/delivered-projects/AARIAH.png",
+      "image": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/delivered-projects/AARIAH.png",
       "title": "AARIAH",
       "clientType": "निजी",
       "subtitle": "AARIAH NGO के लिए पोर्टल",

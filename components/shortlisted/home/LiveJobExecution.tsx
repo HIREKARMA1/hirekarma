@@ -17,8 +17,8 @@ const LiveJobExecution: React.FC = () => {
 
     // HireKarma Logo URLs based on theme
     const hirekarmaLogoUrl = mounted && resolvedTheme === "dark"
-        ? "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png"
-        : "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png";
+        ? "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png"
+        : "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png";
 
     // Solviq Logo URLs based on theme
     const solviqLogoUrl = mounted && resolvedTheme === "dark"

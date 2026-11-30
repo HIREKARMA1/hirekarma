@@ -71,8 +71,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div className="col-span-2 space-y-4 md:col-span-1 md:pr-6">
             <Image
-              src="https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogowhite.png"
-              alt="HireKarma"
+              src="https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/HKlogowhite.png"              alt="HireKarma"
               width={160}
               height={36}
               className="h-8 w-auto sm:h-9"

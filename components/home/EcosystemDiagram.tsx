@@ -19,7 +19,7 @@ import { theme } from "@/config/theme";
 import { useHomeLocale } from "@/contexts/HomeLocaleContext";
 
 const HK_LOGO_WHITE =
-  "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogowhite.png";
+  "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/HKlogowhite.png";
 
 const NODE_META: Record<
   string,
