@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'hirekarma.s3.us-east-1.amazonaws.com',
+        hostname: 'hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com',
         port: '',
         pathname: '/**',
       },

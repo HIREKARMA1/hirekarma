@@ -64,7 +64,7 @@ const SolutionSection: React.FC = () => {
         <div className="relative order-2 lg:order-2 px-0 sm:px-5 md:px-5 mt-6 lg:mt-0">
           <div className="relative w-full h-[250px] sm:h-[300px] md:h-[350px] lg:h-[400px] overflow-hidden rounded-2xl">
             <Image
-              src="https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/about-us/transforming_solution.gif"
+              src="https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/about-us/transforming_solution.gif"
               alt={solution.imageAlt}
               fill
               priority

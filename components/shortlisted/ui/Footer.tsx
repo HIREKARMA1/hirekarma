@@ -16,8 +16,8 @@ const Footer: React.FC = () => {
 
     // Logo URLs based on theme
     const logoUrl = mounted && resolvedTheme === "dark"
-        ? "https://hirekarma.s3.us-east-1.amazonaws.com/shortlisted/shortlisted-logo-dm.png"
-        : "https://hirekarma.s3.us-east-1.amazonaws.com/shortlisted/shortlisted-logo-lm.png";
+        ? "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/shortlisted/shortlisted-logo-dm.png"
+        : "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/shortlisted/shortlisted-logo-lm.png";
 
     const productLinks = [
         { name: "Disha", href: "https://disha.hirekarma.in/auth/login" },

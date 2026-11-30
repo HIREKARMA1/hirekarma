@@ -492,7 +492,7 @@ const Navbar: React.FC<NavbarProps> = ({ className = "" }) => {
               onClick={closeDropdowns}
             >
               <Image
-                src="https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png"
+                src="https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png"
                 alt="HireKarma"
                 width={180}
                 height={40}

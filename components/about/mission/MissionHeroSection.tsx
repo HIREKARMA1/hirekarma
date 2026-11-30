@@ -19,7 +19,7 @@ import { theme } from "@/config/theme";
 import { HighlightedHeadingParts } from "@/components/shared/HighlightMark";
 
 const GRAD_PHOTO =
-  "https://hirekarma.s3.us-east-1.amazonaws.com/shortlisted/herosection3.jpeg";
+  "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/shortlisted/herosection3.jpeg";
 
 type ProductAccentKey = keyof typeof theme.productAccents;
 
