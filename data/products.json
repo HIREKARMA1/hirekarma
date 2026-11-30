@@ -2,7 +2,7 @@
   "products": [
     {
       "id": "disha",
-      "logoLight": "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png",
+      "logoLight": "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/home_ui/HKlogoblack.png",
       "logoDark": "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/home_ui/HKlogowhite.png",
       "title": "DISHA",
       "subtitle": "Career Intelligence Transformation",
