@@ -11,15 +11,15 @@ import { HighlightedHeadingParts } from "@/components/shared/HighlightMark";
 
 const PHOTOS = {
   team: {
-    src: "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/about-us/culture/bputojob-min.jpg",
+    src: "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/about-us/culture/bputojob-min.jpg",
     alt: "Team collaboration",
   },
   celebration: {
-    src: "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/about-us/culture/diwali-celibration.jpg",
+    src: "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/about-us/culture/diwali-celibration.jpg",
     alt: "Team celebration",
   },
   workspace: {
-    src: "https://hirekarma.s3.us-east-1.amazonaws.com/hirekarma_ui/about-us/culture/potloak.jpg",
+    src: "https://hirekarma-hk-migrated.s3.ap-south-1.amazonaws.com/hirekarma_ui/about-us/culture/potloak.jpg",
     alt: "Team at work",
   },
 } as const;
