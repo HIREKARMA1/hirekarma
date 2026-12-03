@@ -425,14 +425,14 @@ const Navbar: React.FC<NavbarProps> = ({ className = "" }) => {
                 {item.label}
               </Link>
             </div>
-            <Link
+            {/* <Link
               href={item.href}
               onClick={closeDropdowns}
               className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-semibold text-[#1b52a4] transition hover:bg-[#1b52a4]/08"
             >
               View all
               <ArrowRight className="h-3 w-3" />
-            </Link>
+            </Link> */}
           </div>
           ) : null}
 
