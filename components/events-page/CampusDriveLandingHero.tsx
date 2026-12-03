@@ -6,15 +6,15 @@ import { ArrowRight } from "lucide-react";
 import styles from "./CampusDriveLandingHero.module.css";
 
 const PORTRAITS = [
-  { id: "9th", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/9th.png" },
-  { id: "8th", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/8th.png" },
-  { id: "7th", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/7th.png" },
-  { id: "6th", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/6th.png" },
-  { id: "5th", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/5th.png" },
-  { id: "4th", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/4th.png" },
-  { id: "3rd", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/10th.jpeg" },
-  { id: "2nd", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/2nd.png" },
-  { id: "1st", imageSrc: "https://disha-ui.s3.ap-south-1.amazonaws.com/campus_drive_logo/1st.png" },
+  { id: "9th", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/9th.png" },
+  { id: "8th", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/8th.png" },
+  { id: "7th", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/7th.png" },
+  { id: "6th", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/6th.png" },
+  { id: "5th", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/5th.png" },
+  { id: "4th", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/4th.png" },
+  { id: "3rd", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/10th.jpeg" },
+  { id: "2nd", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/2nd.png" },
+  { id: "1st", imageSrc: "https://disha-ui-hk-migrated.s3.ap-south-1.amazonaws.com/campus_drive_logo/1st.png" },
 ] as const;
 
 const FEATURES = [
